@@ -1,0 +1,139 @@
+{
+  "langkah1": {
+    "initial": [
+      "A",
+      "B",
+      "E"
+    ],
+    "logs": [
+      "[FORWARD] Aturan Terpemicu: IF ['A', 'B'] THEN C",
+      "[FORWARD] Aturan Terpemicu: IF ['C'] THEN D",
+      "[FORWARD] Aturan Terpemicu: IF ['D', 'E'] THEN F"
+    ],
+    "final": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ]
+  },
+  "langkah2": {
+    "goal": "F",
+    "logs": [
+      "[BACKWARD] Goal 'C' Terbukti dari Sub-goal: ['A', 'B']",
+      "[BACKWARD] Goal 'D' Terbukti dari Sub-goal: ['C']",
+      "[BACKWARD] Goal 'F' Terbukti dari Sub-goal: ['D', 'E']"
+    ],
+    "proven": true
+  },
+  "langkah3": {
+    "gejala": [
+      "no_web_access",
+      "ping_ip_ok"
+    ],
+    "diagnosa": "DIAGNOSA: Masalah Konfigurasi DNS. Solusi: Set DNS Google 8.8.8.8 atau 1.1.1.1."
+  },
+  "post_test": [
+    {
+      "profile": {
+        "nama": "Mahasiswa A (Zaki Yusron Hasyimmi)",
+        "ipk": 3.82,
+        "penghasilan_ortu": 2500000,
+        "prestasi_akademik": true,
+        "organisasi_aktif": false
+      },
+      "initial_facts": [
+        "IPK_MEMENUHI",
+        "OrangTua_KurangMampu",
+        "Prestasi_Akademik"
+      ],
+      "fc_approved": true,
+      "fc_final_facts": [
+        "BEASISWA_DISETUJUI",
+        "IPK_MEMENUHI",
+        "Layak_Ekonomi",
+        "Layak_Prestasi",
+        "OrangTua_KurangMampu",
+        "Prestasi_Akademik"
+      ],
+      "fc_trace": [
+        "R1 Terpicu: IF IPK >= 3.5 AND OrangTua_KurangMampu THEN Layak_Ekonomi",
+        "R2 Terpicu: IF IPK >= 3.5 AND (Prestasi_Akademik OR Organisasi_Aktif) THEN Layak_Prestasi",
+        "R3 Terpicu: IF Layak_Ekonomi OR Layak_Prestasi THEN BEASISWA_DISETUJUI"
+      ],
+      "bc_proven": true,
+      "bc_trace": [
+        "Fakta 'IPK_MEMENUHI' ditemukan di Working Memory.",
+        "Fakta 'OrangTua_KurangMampu' ditemukan di Working Memory.",
+        "Goal 'Layak_Ekonomi' TERBUKTI melalui sub-goal ['IPK_MEMENUHI', 'OrangTua_KurangMampu'].",
+        "Goal 'BEASISWA_DISETUJUI' TERBUKTI melalui sub-goal ['Layak_Ekonomi']."
+      ]
+    },
+    {
+      "profile": {
+        "nama": "Mahasiswa B (Bima Pratama)",
+        "ipk": 3.65,
+        "penghasilan_ortu": 5500000,
+        "prestasi_akademik": false,
+        "organisasi_aktif": true
+      },
+      "initial_facts": [
+        "IPK_MEMENUHI",
+        "Organisasi_Aktif"
+      ],
+      "fc_approved": true,
+      "fc_final_facts": [
+        "BEASISWA_DISETUJUI",
+        "IPK_MEMENUHI",
+        "Layak_Prestasi",
+        "Organisasi_Aktif"
+      ],
+      "fc_trace": [
+        "R2 Terpicu: IF IPK >= 3.5 AND (Prestasi_Akademik OR Organisasi_Aktif) THEN Layak_Prestasi",
+        "R3 Terpicu: IF Layak_Ekonomi OR Layak_Prestasi THEN BEASISWA_DISETUJUI"
+      ],
+      "bc_proven": true,
+      "bc_trace": [
+        "Fakta 'IPK_MEMENUHI' ditemukan di Working Memory.",
+        "Sub-goal 'OrangTua_KurangMampu' gagal dibuktikan.",
+        "Fakta 'IPK_MEMENUHI' ditemukan di Working Memory.",
+        "Sub-goal 'Prestasi_Akademik' gagal dibuktikan.",
+        "Fakta 'IPK_MEMENUHI' ditemukan di Working Memory.",
+        "Fakta 'Organisasi_Aktif' ditemukan di Working Memory.",
+        "Goal 'Layak_Prestasi' TERBUKTI melalui sub-goal ['IPK_MEMENUHI', 'Organisasi_Aktif'].",
+        "Goal 'BEASISWA_DISETUJUI' TERBUKTI melalui sub-goal ['Layak_Prestasi']."
+      ]
+    },
+    {
+      "profile": {
+        "nama": "Mahasiswa C (Dimas Arya)",
+        "ipk": 3.2,
+        "penghasilan_ortu": 2200000,
+        "prestasi_akademik": true,
+        "organisasi_aktif": true
+      },
+      "initial_facts": [
+        "OrangTua_KurangMampu",
+        "Organisasi_Aktif",
+        "Prestasi_Akademik"
+      ],
+      "fc_approved": false,
+      "fc_final_facts": [
+        "OrangTua_KurangMampu",
+        "Organisasi_Aktif",
+        "Prestasi_Akademik"
+      ],
+      "fc_trace": [
+        "Tidak ada aturan produksi (R1/R2/R3) yang terpenuhi."
+      ],
+      "bc_proven": false,
+      "bc_trace": [
+        "Sub-goal 'IPK_MEMENUHI' gagal dibuktikan.",
+        "Sub-goal 'IPK_MEMENUHI' gagal dibuktikan.",
+        "Sub-goal 'IPK_MEMENUHI' gagal dibuktikan."
+      ]
+    }
+  ]
+}
