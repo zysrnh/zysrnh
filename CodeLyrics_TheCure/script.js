@@ -136,6 +136,11 @@ const lyricCaptionEl = document.getElementById('lyricCaption');
 const hudEl = document.getElementById('hud');
 const btnPlay = document.getElementById('btnPlay');
 const btnReset = document.getElementById('btnReset');
+const btnOffsetMinus = document.getElementById('btnOffsetMinus');
+const btnOffsetPlus = document.getElementById('btnOffsetPlus');
+const offsetBadge = document.getElementById('offsetBadge');
+const btnSyncMode = document.getElementById('btnSyncMode');
+const btnDownloadJson = document.getElementById('btnDownloadJson');
 const btnAspect = document.getElementById('btnAspect');
 const btnHideHud = document.getElementById('btnHideHud');
 const inputAudio = document.getElementById('inputAudio');
@@ -144,6 +149,9 @@ const inputJson = document.getElementById('inputJson');
 let isPlaying = false;
 let camX = 0;
 let camY = 0;
+let timingOffset = 0;
+let syncMode = false;
+let syncCursor = 0;
 let audioCtx = null;
 let analyser = null;
 let dataArray = null;
@@ -227,7 +235,7 @@ function getVisibleCodeAtTime(line, now) {
 }
 
 function renderFrame() {
-  const now = media.currentTime || 0;
+  const now = Math.max(0, (media.currentTime || 0) - timingOffset);
 
   let activeIdx = -1;
   for (let i = 0; i < LYRICS.length; i++) {
@@ -330,6 +338,43 @@ function resetAll() {
 
 btnPlay.addEventListener('click', togglePlay);
 btnReset.addEventListener('click', resetAll);
+
+function updateOffset(delta) {
+  timingOffset = Math.round((timingOffset + delta) * 10) / 10;
+  offsetBadge.textContent = `${timingOffset >= 0 ? '+' : ''}${timingOffset.toFixed(1)}s`;
+  renderFrame();
+}
+
+btnOffsetMinus.addEventListener('click', () => updateOffset(-0.2));
+btnOffsetPlus.addEventListener('click', () => updateOffset(0.2));
+
+function getFlatWords() {
+  const list = [];
+  LYRICS.forEach((line, lIdx) => {
+    (line.words || []).forEach((word, wIdx) => {
+      list.push({ line, word, lIdx, wIdx });
+    });
+  });
+  return list;
+}
+
+btnSyncMode.addEventListener('click', () => {
+  syncMode = !syncMode;
+  syncCursor = 0;
+  btnSyncMode.classList.toggle('primary', syncMode);
+  btnSyncMode.textContent = syncMode ? 'Sync ON (Tap Enter)' : 'Sync (T)';
+  btnDownloadJson.style.display = syncMode ? 'inline-block' : 'none';
+});
+
+btnDownloadJson.addEventListener('click', () => {
+  const blob = new Blob([JSON.stringify(LYRICS, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'lyrics.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
+
 btnAspect.addEventListener('click', () => {
   stage.classList.toggle('portrait');
   btnAspect.textContent = stage.classList.contains('portrait') ? '9:16' : 'Full';
@@ -371,6 +416,30 @@ window.addEventListener('keydown', (e) => {
     resetAll();
   } else if (e.key === 'h' || e.key === 'H') {
     hudEl.classList.toggle('hidden');
+  } else if (e.key === 't' || e.key === 'T') {
+    btnSyncMode.click();
+  } else if (e.key === 'Enter' && syncMode) {
+    e.preventDefault();
+    const flat = getFlatWords();
+    if (syncCursor < flat.length) {
+      const t = Math.round((media.currentTime || 0) * 100) / 100;
+      const cur = flat[syncCursor];
+      cur.word.t = t;
+      cur.word.end = Math.round((t + 0.45) * 100) / 100;
+      if (cur.wIdx === 0) cur.line.t = t;
+      cur.line.end = cur.word.end;
+      if (syncCursor > 0) {
+        const prev = flat[syncCursor - 1];
+        prev.word.end = Math.max(prev.word.t + 0.1, t - 0.02);
+        if (prev.lIdx === cur.lIdx) {
+          prev.line.end = cur.word.end;
+        } else {
+          prev.line.end = prev.word.end;
+        }
+      }
+      syncCursor += 1;
+      renderFrame();
+    }
   }
 });
 
