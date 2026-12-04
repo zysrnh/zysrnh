@@ -1,94 +1,115 @@
-*{
+* {
     box-sizing: border-box;
     margin: 0;
-
+    padding: 0;
 }
 
 body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     background: #FFFFFF;
-    color: white;
-    line-height: 1.0;
+    color: #14213D;
+    line-height: 1.5;
 }
 
 header {
     background: #14213D;
     color: #E5E5E5;
     text-align: center;
-    padding: 40px;
+    padding: 36px 20px;
+}
+
+header h1 {
+    font-size: 1.9rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 0.98rem;
+    opacity: 0.88;
 }
 
 header button {
-    margin-top: 20px;
-    padding: 5px;
-    border-radius: 10px;
+    margin-top: 18px;
+    padding: 8px 18px;
+    border-radius: 8px;
     border: none;
+    background: #FCA311;
+    color: #14213D;
+    font-weight: 600;
     cursor: pointer;
-    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
-    transition: all;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.25);
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+header button:hover {
+    opacity: 0.92;
 }
 
 main {
-    max-width: 900px;
-    margin: 40px auto;
-    
-    
-
+    max-width: 820px;
+    margin: 36px auto;
+    padding: 0 20px;
 }
 
 .kartu {
     background: #14213D;
-    padding: 20px;
+    color: #FFFFFF;
+    padding: 24px;
     margin-bottom: 20px;
-    border-radius: 10px;
-    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
-    transition: all;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.kartu h2 {
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+    letter-spacing: 0.03em;
 }
 
 .input-area {
-    background: #14213D;
-    padding: 20px;
-    margin-bottom: 20px;
-    border-radius: 10px;
-    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
-    transition: all;
-
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
 }
 
 .input-area input {
-    width: 100%;
-    padding: 10px;
-    border-radius: 10px;
-    border: none;
-    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
-    transition: all;
     flex: 1;
-    margin-bottom: 10px;
-    
+    min-width: 0;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 0.95rem;
+    outline: none;
 }
 
 .input-area button {
-    flex: 1;
+    flex: 0 0 auto;
     background: #FCA311;
-    padding: 10px;
-    border-radius: 10px;
+    color: #14213D;
+    font-weight: 600;
+    padding: 11px 22px;
+    border-radius: 8px;
     border: none;
-    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
-    transition: all;
     cursor: pointer;
+    transition: opacity 0.15s ease;
 }
 
+.input-area button:hover {
+    opacity: 0.92;
+}
 
 #daftarTugas {
     list-style: none;
-    margin-bottom: 12px;
+    padding-left: 0;
+    margin-bottom: 14px;
 }
 
 #daftarTugas li {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    gap: 12px;
     background: rgba(255, 255, 255, 0.08);
     padding: 10px 14px;
     border-radius: 8px;
@@ -110,8 +131,14 @@ main {
     color: #FFFFFF;
     border: none;
     border-radius: 6px;
-    padding: 6px 12px;
+    padding: 6px 14px;
+    font-weight: 600;
     cursor: pointer;
+}
+
+#info {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.78);
 }
 
 body.dark-theme {
@@ -120,7 +147,6 @@ body.dark-theme {
 }
 
 body.dark-theme header,
-body.dark-theme .kartu,
-body.dark-theme .input-area {
+body.dark-theme .kartu {
     background: #1E293B;
 }
