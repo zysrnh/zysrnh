@@ -1,0 +1,126 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: #FFFFFF;
+    color: white;
+    line-height: 1.0;
+}
+
+header {
+    background: #14213D;
+    color: #E5E5E5;
+    text-align: center;
+    padding: 40px;
+}
+
+header button {
+    margin-top: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
+    transition: all;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    
+    
+
+}
+
+.kartu {
+    background: #14213D;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
+    transition: all;
+}
+
+.input-area {
+    background: #14213D;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
+    transition: all;
+
+}
+
+.input-area input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
+    transition: all;
+    flex: 1;
+    margin-bottom: 10px;
+    
+}
+
+.input-area button {
+    flex: 1;
+    background: #FCA311;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
+    transition: all;
+    cursor: pointer;
+}
+
+
+#daftarTugas {
+    list-style: none;
+    margin-bottom: 12px;
+}
+
+#daftarTugas li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+#daftarTugas li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+#daftarTugas li.selesai span {
+    text-decoration: line-through;
+    opacity: 0.55;
+}
+
+.btnHapus {
+    background: #E63946;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+body.dark-theme {
+    background: #0B1120;
+    color: #E5E5E5;
+}
+
+body.dark-theme header,
+body.dark-theme .kartu,
+body.dark-theme .input-area {
+    background: #1E293B;
+}
