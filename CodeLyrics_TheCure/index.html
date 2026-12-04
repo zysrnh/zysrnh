@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>theCure.ts — Antigravity Code Lyrics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stage-wrapper">
+    <!-- 9:16 TikTok Portrait Frame -->
+    <div id="stage" class="stage portrait">
+      <div class="ambient-glow"></div>
+
+      <!-- 3D Handheld Camera Container -->
+      <div id="cameraRig" class="camera-rig">
+        <div class="editor-window">
+          <!-- IDE Top Tabs & Breadcrumb -->
+          <div class="ide-tabs">
+            <div class="tab active">
+              <span class="ts-badge">TS</span>
+              <span>theCure.ts</span>
+            </div>
+            <div class="tab muted">
+              <span class="ts-badge">TS</span>
+              <span>inAnotherLife.ts</span>
+            </div>
+          </div>
+
+          <div class="ide-breadcrumb">
+            <span>src</span>
+            <span class="sep">&rsaquo;</span>
+            <span>theCure.ts</span>
+            <span class="sep">&rsaquo;</span>
+            <span class="fn-crumb">fn theCure</span>
+          </div>
+
+          <!-- Code Lines -->
+          <div id="codeViewport" class="code-viewport">
+            <div id="codeLines" class="code-lines"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Peripheral Lens Vignette -->
+      <div class="vignette"></div>
+
+      <!-- Subtitle Lyric Pill (Clean, No Blur-Box Artifact) -->
+      <div id="lyricCaption" class="lyric-caption"></div>
+
+      <!-- Floating HUD Controls (Auto-hide with H) -->
+      <div id="hud" class="hud">
+        <button id="btnPlay" type="button" class="hud-btn primary">Play (Space)</button>
+        <button id="btnReset" type="button" class="hud-btn">Reset (R)</button>
+        <button id="btnAspect" type="button" class="hud-btn">9:16</button>
+        <label class="hud-btn file-btn">
+          Load Audio
+          <input id="inputAudio" type="file" accept="audio/*,video/*" hidden />
+        </label>
+        <label class="hud-btn file-btn">
+          Load JSON
+          <input id="inputJson" type="file" accept=".json,application/json" hidden />
+        </label>
+        <button id="btnHideHud" type="button" class="hud-btn" title="Tekan H untuk tampilkan lagi">Hide (H)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden Media Player using song.mp4 in the same folder -->
+  <video id="mediaPlayer" src="song.mp4" playsinline preload="auto" style="display:none;"></video>
+
+  <script src="script.js"></script>
+</body>
+</html>

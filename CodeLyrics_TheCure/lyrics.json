@@ -1,0 +1,127 @@
+[
+  {
+    "t": 0.8,
+    "end": 5.8,
+    "text": "It's not enough",
+    "code": "async function theCure(you) {",
+    "words": [
+      { "w": "async ", "t": 0.8, "end": 1.3 },
+      { "w": "function ", "t": 1.3, "end": 2.0 },
+      { "w": "theCure(", "t": 2.0, "end": 3.4 },
+      { "w": "you", "t": 3.4, "end": 4.4 },
+      { "w": ") {", "t": 4.4, "end": 5.8 }
+    ]
+  },
+  {
+    "t": 6.8,
+    "end": 11.2,
+    "text": "All because my head is full of poison",
+    "code": "  const head = fullOf(\"poison\");",
+    "words": [
+      { "w": "  const ", "t": 6.8, "end": 7.5 },
+      { "w": "head ", "t": 7.5, "end": 8.2 },
+      { "w": "= ", "t": 8.2, "end": 8.5 },
+      { "w": "fullOf(", "t": 8.5, "end": 9.4 },
+      { "w": "\"poison\"", "t": 9.4, "end": 10.7 },
+      { "w": ");", "t": 10.7, "end": 11.2 }
+    ]
+  },
+  {
+    "t": 11.3,
+    "end": 14.3,
+    "text": "And my heart is full of doubt",
+    "code": "  let heart = fullOf(\"doubt\");",
+    "words": [
+      { "w": "  let ", "t": 11.3, "end": 11.8 },
+      { "w": "heart ", "t": 11.8, "end": 12.4 },
+      { "w": "= ", "t": 12.4, "end": 12.7 },
+      { "w": "fullOf(", "t": 12.7, "end": 13.4 },
+      { "w": "\"doubt\"", "t": 13.4, "end": 14.0 },
+      { "w": ");", "t": 14.0, "end": 14.3 }
+    ]
+  },
+  {
+    "t": 14.4,
+    "end": 17.5,
+    "text": "I got toxins in my bloodstream",
+    "code": "  toxins.in(my.bloodstream);",
+    "words": [
+      { "w": "  toxins", "t": 14.4, "end": 15.2 },
+      { "w": ".in(", "t": 15.2, "end": 15.7 },
+      { "w": "my.", "t": 15.7, "end": 16.3 },
+      { "w": "bloodstream", "t": 16.3, "end": 17.2 },
+      { "w": ");", "t": 17.2, "end": 17.5 }
+    ]
+  },
+  {
+    "t": 17.6,
+    "end": 20.8,
+    "text": "You tried so hard to suck out",
+    "code": "  await you.tryHard(\"suckOut\");",
+    "words": [
+      { "w": "  await ", "t": 17.6, "end": 18.2 },
+      { "w": "you.", "t": 18.2, "end": 18.8 },
+      { "w": "tryHard(", "t": 18.8, "end": 19.6 },
+      { "w": "\"suckOut\"", "t": 19.6, "end": 20.5 },
+      { "w": ");", "t": 20.5, "end": 20.8 }
+    ]
+  },
+  {
+    "t": 20.9,
+    "end": 24.0,
+    "text": "And it feels like medication",
+    "code": "  // feels like medication",
+    "words": [
+      { "w": "  // ", "t": 20.9, "end": 21.4 },
+      { "w": "feels ", "t": 21.4, "end": 22.1 },
+      { "w": "like ", "t": 22.1, "end": 22.7 },
+      { "w": "medication", "t": 22.7, "end": 24.0 }
+    ]
+  },
+  {
+    "t": 24.1,
+    "end": 27.3,
+    "text": "And it's good for me, I'm sure",
+    "code": "  if (goodFor(\"me\")) sure = true;",
+    "words": [
+      { "w": "  if ", "t": 24.1, "end": 24.6 },
+      { "w": "(goodFor(", "t": 24.6, "end": 25.4 },
+      { "w": "\"me\"", "t": 25.4, "end": 26.0 },
+      { "w": ")) ", "t": 26.0, "end": 26.3 },
+      { "w": "sure = true;", "t": 26.3, "end": 27.3 }
+    ]
+  },
+  {
+    "t": 27.4,
+    "end": 31.8,
+    "text": "But it don't matter how your love feels anymore",
+    "code": "  // don't matter how love feels anymore",
+    "words": [
+      { "w": "  // ", "t": 27.4, "end": 27.9 },
+      { "w": "don't matter ", "t": 27.9, "end": 29.0 },
+      { "w": "how love ", "t": 29.0, "end": 30.2 },
+      { "w": "feels anymore", "t": 30.2, "end": 31.8 }
+    ]
+  },
+  {
+    "t": 32.0,
+    "end": 34.8,
+    "text": "It'll never be the cure",
+    "code": "  return never(\"the cure\");",
+    "words": [
+      { "w": "  return ", "t": 32.0, "end": 32.7 },
+      { "w": "never(", "t": 32.7, "end": 33.4 },
+      { "w": "\"the cure\"", "t": 33.4, "end": 34.4 },
+      { "w": ");", "t": 34.4, "end": 34.8 }
+    ]
+  },
+  {
+    "t": 34.9,
+    "end": 36.2,
+    "text": "",
+    "code": "}",
+    "words": [
+      { "w": "}", "t": 34.9, "end": 35.8 }
+    ]
+  }
+]
