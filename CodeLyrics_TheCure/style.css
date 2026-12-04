@@ -60,21 +60,22 @@ body {
   pointer-events: none;
 }
 
-/* 3D Handheld Camera Perspective */
+/* 3D Handheld Macro Camera Perspective */
 .camera-rig {
   position: relative;
   width: 680px;
   transform-style: preserve-3d;
-  transform: perspective(900px) rotateX(7deg) rotateY(-11deg) rotateZ(-2.5deg) scale(1.22);
+  transform: perspective(780px) rotateX(11deg) rotateY(-16deg) rotateZ(-4.5deg) scale(1.88);
   will-change: transform;
 }
 
 .editor-window {
-  background: rgba(9, 13, 22, 0.92);
+  background: rgba(7, 10, 18, 0.94);
   border-radius: 12px;
   padding: 14px 18px 28px 18px;
-  border: 1px solid rgba(255, 255, 255, 0.07);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.9);
+  -webkit-box-reflect: below 4px linear-gradient(transparent 72%, rgba(255, 255, 255, 0.07));
 }
 
 .ide-tabs {
@@ -136,12 +137,14 @@ body {
   align-items: baseline;
   font-size: 17px;
   line-height: 1.5;
-  opacity: 0.28;
-  transition: opacity 0.25s ease;
+  opacity: 0.22;
+  filter: blur(1.5px);
+  transition: opacity 0.28s ease, filter 0.28s ease;
 }
 
 .code-line.past {
-  opacity: 0.56;
+  opacity: 0.44;
+  filter: blur(0.65px);
 }
 
 .code-line.active {
@@ -164,35 +167,60 @@ body {
   position: relative;
 }
 
-/* Neon Syntax Highlighting */
+/* Neon Syntax Highlighting (Double-layer Halation Bloom) */
 .tok-kw {
-  color: #c084fc;
-  text-shadow: 0 0 12px rgba(192, 132, 252, 0.55);
+  color: #d8b4fe;
+  text-shadow: 0 0 8px rgba(192, 132, 252, 0.8), 0 0 22px rgba(168, 85, 247, 0.55);
 }
 
 .tok-fn {
-  color: #38bdf8;
-  text-shadow: 0 0 12px rgba(56, 189, 248, 0.55);
+  color: #7dd3fc;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.8), 0 0 22px rgba(56, 189, 248, 0.55);
 }
 
 .tok-str {
-  color: #fbbf24;
-  text-shadow: 0 0 12px rgba(251, 191, 36, 0.52);
+  color: #fde68a;
+  text-shadow: 0 0 8px rgba(251, 191, 36, 0.8), 0 0 22px rgba(251, 191, 36, 0.52);
 }
 
 .tok-cmt {
-  color: #f472b6;
-  text-shadow: 0 0 12px rgba(244, 114, 182, 0.55);
+  color: #f9a8d4;
+  text-shadow: 0 0 8px rgba(244, 114, 182, 0.8), 0 0 22px rgba(244, 114, 182, 0.55);
 }
 
 .tok-var {
-  color: #f87171;
-  text-shadow: 0 0 10px rgba(248, 113, 113, 0.45);
+  color: #fca5a5;
+  text-shadow: 0 0 8px rgba(248, 113, 113, 0.75), 0 0 18px rgba(248, 113, 113, 0.45);
 }
 
 .tok-punc {
-  color: #e2e8f0;
-  text-shadow: 0 0 8px rgba(226, 232, 240, 0.35);
+  color: #f8fafc;
+  text-shadow: 0 0 8px rgba(226, 232, 240, 0.55);
+}
+
+/* VS Code Autocomplete Popup */
+.ac-popup {
+  position: absolute;
+  left: 0;
+  top: 1.45em;
+  background: #141926;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 5px;
+  padding: 3px 0;
+  min-width: 110px;
+  font-size: 11px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.85);
+  z-index: 15;
+}
+
+.ac-item {
+  padding: 2px 8px;
+  color: rgba(226, 232, 240, 0.65);
+}
+
+.ac-item.selected {
+  background: rgba(56, 189, 248, 0.25);
+  color: #ffffff;
 }
 
 /* Glowing White Vertical Cursor */

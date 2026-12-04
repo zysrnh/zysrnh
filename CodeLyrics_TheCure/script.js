@@ -242,7 +242,16 @@ function renderFrame() {
     const isActive = i === activeIdx;
     const isPast = i < activeIdx;
     const cls = isActive ? 'active' : isPast ? 'past' : '';
-    const cursorHtml = isActive ? '<span id="activeCursor" class="cursor"></span>' : '';
+    let popupHtml = '';
+    if (isActive && /fullOf\("$|tryHard\("$|never\("$/.test(typed)) {
+      const hint = typed.includes('tryHard')
+        ? '"suckOut"'
+        : typed.includes('never')
+        ? '"the cure"'
+        : '"poison"';
+      popupHtml = `<span class="ac-popup"><div class="ac-item selected">${hint}</div><div class="ac-item">"doubt"</div></span>`;
+    }
+    const cursorHtml = isActive ? `<span id="activeCursor" class="cursor">${popupHtml}</span>` : '';
     html += `<div class="code-line ${cls}"><span class="line-num">${num}</span><span class="line-content">${highlightTs(typed)}${cursorHtml}</span></div>`;
   }
   codeLinesEl.innerHTML = html;
@@ -250,22 +259,26 @@ function renderFrame() {
   const activeLine = activeIdx >= 0 ? LYRICS[activeIdx] : null;
   lyricCaptionEl.textContent = activeLine ? activeLine.text || '' : '';
 
-  // Smooth camera tracking following the active cursor
+  // Smooth aggressive macro camera tracking following active cursor
   let targetX = 0;
   let targetY = 0;
   const cursorEl = document.getElementById('activeCursor');
   if (cursorEl) {
     const stageRect = stage.getBoundingClientRect();
     const curRect = cursorEl.getBoundingClientRect();
-    const dx = stageRect.left + stageRect.width * 0.5 - (curRect.left + curRect.width / 2);
-    const dy = stageRect.top + stageRect.height * 0.46 - (curRect.top + curRect.height / 2);
-    targetX = Math.max(-140, Math.min(140, camX + dx * 0.14));
-    targetY = Math.max(-110, Math.min(110, camY + dy * 0.14));
+    const dx = stageRect.left + stageRect.width * 0.48 - (curRect.left + curRect.width / 2);
+    const dy = stageRect.top + stageRect.height * 0.44 - (curRect.top + curRect.height / 2);
+    targetX = Math.max(-280, Math.min(280, camX + dx * 0.24));
+    targetY = Math.max(-200, Math.min(200, camY + dy * 0.24));
   }
-  camX += (targetX - camX) * 0.08;
-  camY += (targetY - camY) * 0.08;
+  camX += (targetX - camX) * 0.1;
+  camY += (targetY - camY) * 0.1;
 
-  // Audio-reactive cursor glow
+  // Handheld sway + audio-reactive zoom pulse & cursor glow
+  const tSec = performance.now() / 1000;
+  const swayX = Math.sin(tSec * 1.3) * 4.5;
+  const swayY = Math.cos(tSec * 1.05) * 3.5;
+
   let energy = 0.35;
   if (analyser && dataArray && isPlaying) {
     analyser.getByteFrequencyData(dataArray);
@@ -273,10 +286,11 @@ function renderFrame() {
     for (let j = 0; j < 8; j++) sum += dataArray[j];
     energy = sum / (8 * 255);
   }
-  const glowPx = Math.round(12 + energy * 24);
+  const glowPx = Math.round(18 + energy * 30);
+  const pulseScale = (1.88 + energy * 0.08).toFixed(3);
   document.documentElement.style.setProperty('--cursor-glow', `${glowPx}px`);
 
-  cameraRig.style.transform = `perspective(900px) translate3d(${camX.toFixed(1)}px, ${camY.toFixed(1)}px, 0) rotateX(7deg) rotateY(-11deg) rotateZ(-2.5deg) scale(1.22)`;
+  cameraRig.style.transform = `perspective(780px) translate3d(${(camX + swayX).toFixed(1)}px, ${(camY + swayY).toFixed(1)}px, 0) rotateX(11deg) rotateY(-16deg) rotateZ(-4.5deg) scale(${pulseScale})`;
 
   if (isPlaying && !media.paused && !media.ended) {
     requestAnimationFrame(renderFrame);
