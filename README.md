@@ -60,16 +60,16 @@ const developer = {
 
 ---
 
-### GitHub Activity & 2026 Wrapped
+### GitHub Activity
 
 <div align="center">
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=zysrnh&theme=0)](https://git-wrapped.com/profiles/zysrnh)
-
-<br/>
-
-<img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=zysrnh&theme=dark&hide_border=true&background=0D1117&ring=E5E7EB&fire=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub Streak" />
+<img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=zysrnh&theme=dark&hide_border=true&background=0D1117&ring=E5E7EB&fire=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub Streak" />
 &nbsp;
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zysrnh&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=D1D5DB" alt="Top Languages" />
+<img height="155" src="https://raw.githubusercontent.com/zysrnh/zysrnh/main/assets/langs.svg" alt="Top Languages" />
+
+<br/><br/>
+
+<a href="https://git-wrapped.com/profiles/zysrnh"><img src="https://img.shields.io/badge/2026_GitHub_Wrapped-View_Profile-111827?style=flat-square&logo=github&logoColor=white" alt="2026 GitHub Wrapped" /></a>
 
 </div>
