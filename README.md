@@ -1,111 +1,75 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/zysrnh/zysrnh/main/assets/header.svg" width="700" alt="Zaki Yusron Hasyimmi - Header" />
+<img src="https://raw.githubusercontent.com/zysrnh/zysrnh/main/assets/header.svg" width="680" alt="Zaki Yusron Hasyimmi" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/zysrnh/zysrnh/main/assets/banner.gif" width="680" alt="Developer Banner" />
-
-<br/><br/>
-
 <p>
-  <strong>Fullstack Developer · Freelancer @ Cyberlabs · Bandung, Indonesia</strong>
+  <strong>Fullstack Developer &middot; Cyberlabs &middot; Bandung, Indonesia</strong>
 </p>
 
 <p>
-  <a href="https://zysrnh.my.id/"><img src="https://img.shields.io/badge/Website-zysrnh.my.id-0077B6?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  &nbsp;
-  <a href="mailto:naooolaf@gmail.com"><img src="https://img.shields.io/badge/Email-naooolaf%40gmail.com-0a0a0a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  &nbsp;
-  <a href="https://instagram.com/yrsnhh_"><img src="https://img.shields.io/badge/Instagram-%40yrsnhh__-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  &nbsp;
-  <a href="https://github.com/zysrnh"><img src="https://img.shields.io/badge/GitHub-zysrnh-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  &nbsp;
-  <a href="https://github.com/zysrnh?tab=followers"><img src="https://img.shields.io/github/followers/zysrnh?style=flat-square&color=005F9E&labelColor=0a0a0a&logo=github" alt="Followers" /></a>
+  <a href="https://zysrnh.my.id/"><img src="https://img.shields.io/badge/Website-zysrnh.my.id-111827?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
+  <a href="mailto:naooolaf@gmail.com"><img src="https://img.shields.io/badge/Email-naooolaf%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/yrsnhh_"><img src="https://img.shields.io/badge/Instagram-%40yrsnhh__-111827?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://github.com/zysrnh"><img src="https://img.shields.io/badge/GitHub-zysrnh-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 </div>
-
-<br/>
 
 ---
 
-## About
+### About
 
-Mahasiswa Informatics Engineering di LPKIA Bandung yang berfokus pada pengembangan sistem web berskala enterprise: portal pemerintahan, sistem informasi akademik, dan arsitektur backend yang scalable. Aktif berkontribusi di Cyberlabs dan pengerjaan proyek freelance berbasis ekosistem Laravel dan React.
+Informatics Engineering student at LPKIA Bandung and Fullstack Developer at **Cyberlabs**. Focused on building scalable enterprise web systems, government service portals, academic platforms, and interactive TypeScript applications using the **Laravel**, **Inertia.js**, and **React** ecosystem.
 
-```typescript
+```ts
 const developer = {
-  name     : "Zaki Yusron Hasyimmi",
-  alias    : "zysrnh",
-  role     : "Fullstack Developer",
-  company  : "Cyberlabs",
-  location : "Bandung, West Java, Indonesia",
-  focus    : ["Laravel + Inertia.js + React", "Enterprise Systems", "Web Crawlers & Data Scrapers"],
-  status   : "Open to Freelance",
+  name: "Zaki Yusron Hasyimmi",
+  handle: "zysrnh",
+  role: "Fullstack Developer @ Cyberlabs",
+  location: "Bandung, Indonesia",
+  stack: ["Laravel", "TypeScript", "React", "Inertia.js", "MySQL", "Python"],
+  status: "Open to Freelance & Collaboration",
 };
 ```
 
-<br/>
+---
 
-## Tech Stack
+### Tech Stack
 
-<div align="center">
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend & Data** | PHP · Laravel · Python · MySQL · PostgreSQL · Redis |
+| **Frontend & UI** | TypeScript · JavaScript · React · Next.js · Inertia.js · Tailwind CSS · Blade |
+| **Tools & Infra** | Git · GitHub Actions · Linux · Docker · Nginx · Postman |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,mysql,postgres,redis&theme=dark" alt="Backend & Database" />
-</p>
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,alpinejs,html,css&theme=dark" alt="Frontend & Styling" />
-</p>
+### Selected Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,nginx,postman&theme=dark" alt="Tools & Infrastructure" />
-</p>
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Coretax DJP Simulator** | Academic tax administration simulator aligned with PMK 81/2024 & PMK 131/2024, featuring Google OAuth, e-Faktur, e-Bupot, SPT Posting, and automated grading. | Laravel · React · TypeScript · MySQL | [Repository](https://github.com/zysrnh/CoreTXS_Project) |
+| **CodeLyrics Studio** | Interactive 9:16 TypeScript code-lyrics video maker with GPU 3D preview, custom audio upload, tap sync, and `.webm` video export. | React · TypeScript · Canvas · Web Audio | [Live Demo](https://zysrnh.github.io/CodeLyrics_Project/) · [Repo](https://github.com/zysrnh/CodeLyrics_Project) |
+| **CVMaker Project** | Web-based modern CV & resume builder with structured layout customization. | TypeScript · React | [Repository](https://github.com/zysrnh/CVMaker_Project) |
+| **PATEN PAK MIKO** | Public land-licensing portal (PKKPR) for Kantor Pertanahan Kota Sukabumi. | Laravel · Blade · MySQL | [Repository](https://github.com/zysrnh/Patenpakminko_Cyberlabs) |
+| **Portal Pascasarjana IAI Persis** | Integrated postgraduate academic portal covering Faculty, Academic, and LPPM modules. | Laravel · JavaScript · MySQL | [Repository](https://github.com/zysrnh/PascaIAI_Project) |
+| **Nawasena CRM** | Enterprise CRM for prospect tracking, sales workflow automation, and client management. | Laravel · Blade · MySQL | *Private* |
+| **YScrapy Platform** | Automated web crawler and structured data extraction engine with scheduled queues. | Python · Laravel | *Private* |
 
-<sub>Backend · Frontend · Infrastructure — Inertia.js as fullstack adapter</sub>
+---
 
-</div>
-
-<br/>
-
-## Featured Projects
-
-| Project | Deskripsi | Stack |
-|:--|:--|:--|
-| **Nawasena CRM** | Sistem Customer Relationship Management enterprise untuk tracking prospek, otomasi alur penjualan, dan manajemen data klien. | Laravel · MySQL · Blade |
-| **YScrapy Platform** | Engine automated web crawler dan data scraper untuk ekstraksi data terstruktur skala besar dengan background queue scheduler. | Python · Laravel · Web Scraper |
-| **Portal Pascasarjana IAI Persis** | Portal akademik dan administrasi terintegrasi mencakup modul Fakultas, Akademik, dan LPPM. | Laravel · Inertia.js · React |
-| **PATEN PAK MIKO** | Portal layanan publik pertanahan (PKKPR) Kantor Pertanahan Kota Sukabumi untuk percepatan perizinan tata ruang. | Laravel · MySQL |
-| **Sistem Absensi & Event KADIN Jabar** | Platform presensi digital berbasis verifikasi lokasi dan manajemen agenda acara organisasi KADIN Jawa Barat. | Laravel · MySQL · Blade |
-
-<sub>Sebagian besar client work dan enterprise system berstatus private repository.</sub>
-
-<br/>
-
-## GitHub Stats
+### GitHub Activity & 2026 Wrapped
 
 <div align="center">
 
-<img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=zysrnh&theme=dark&hide_border=true&background=0D1117&ring=0077B6&fire=0077B6&currStreakNum=0077B6&sideNums=FFFFFF&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=zysrnh&theme=0)](https://git-wrapped.com/profiles/zysrnh)
+
+<br/>
+
+<img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=zysrnh&theme=dark&hide_border=true&background=0D1117&ring=E5E7EB&fire=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub Streak" />
 &nbsp;
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zysrnh&layout=compact&hide_border=true&bg_color=0d1117&title_color=0077B6&text_color=c9d1d9" alt="Top languages" />
-
-</div>
-
-<br/>
-
-## Current Focus
-
-- Pengembangan arsitektur web modern yang resilient menggunakan Laravel + Inertia.js + React.
-- Pendalaman TypeScript, optimasi query database, dan sistem crawler data performa tinggi.
-- Terbuka untuk kolaborasi proyek freelance: enterprise web application, admin portal, dan sistem informasi kustom.
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B64,50:005F9E,100:0077B6&height=90&section=footer" alt="Footer" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zysrnh&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=D1D5DB" alt="Top Languages" />
 
 </div>
